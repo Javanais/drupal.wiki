@@ -45,4 +45,5 @@ Exemple pour un drupal 7.9, on créé un fichier drupal-7.9.make contenant :
 
     drush @hostmaster hosting-task @platform_drupal79 verify
 
-Plus d'info, voir : http://community.aegirproject.org/content/manage-your-aegir-system-command-line
+Plus d'info, voir :  
+http://community.aegirproject.org/content/manage-your-aegir-system-command-line
