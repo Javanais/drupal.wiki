@@ -35,15 +35,19 @@ Exemple pour un drupal 7.9, on créé un fichier drupal-7.9.make contenant :
 
 ### 1. Ajout d'un alias drush pour un site (3 étapes)
 
-    drush provision-save '@site.demo.javanais.fr' --context_type='site' --uri='site.demo.javanais.fr' --platform='@platform_drupal79' --server='@server_master' --db_server='@server_localhost' --profile='default' --client_name='admin'
+    drush provision-save '@monsite.demo.javanais.fr' --context_type='site' --uri='monsite.demo.javanais.fr' --platform='@platform_drupal79' --server='@server_master' --db_server='@server_localhost' --profile='default' --client_name='admin'
 
 ### 2. Installation du site
 
-    drush @site.demo.javanais.fr provision-install
+    drush @monsite.demo.javanais.fr provision-install
 
 ### 3. Importer dans le backend (option)
 
     drush @hostmaster hosting-task @platform_drupal79 verify
+
+# Cloner un site
+
+    drush @monsite.demo2.javanais.fr provision-clone test-monsite.demo2.javanais.fr
 
 Plus d'info, voir :  
 http://community.aegirproject.org/content/manage-your-aegir-system-command-line
