@@ -1,4 +1,3 @@
-# Installation
 `$ apt-get install sudo`
 
 `$ echo "deb http://debian.aegirproject.org stable main" | sudo tee -a /etc/apt/sources.list.d/aegir-stable.list`
