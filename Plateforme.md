@@ -31,4 +31,18 @@ Exemple pour un drupal 7.9, on créé un fichier drupal-7.9.make contenant :
 
     drush @hostmaster hosting-import @platform_drupal79
 
+# Création d'un site 
+
+### 1. Ajout d'un alias drush pour un site
+
+    drush provision-save '@site.demo.javanais.fr' --context_type='site' --uri='site.demo.javanais.fr' --platform='@platform_drupal79' --server='@server_master' --db_server='@server_localhost' --profile='default' --client_name='admin'
+
+### 2. Installation du site
+
+    drush @site.demo.javanais.fr provision-install
+
+### 3. Importer dans le backend (option)
+
+    drush @hostmaster hosting-task @platform_drupal79 verify
+
 Plus d'info, voir : http://community.aegirproject.org/content/manage-your-aegir-system-command-line
