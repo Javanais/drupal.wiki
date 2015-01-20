@@ -1,5 +1,5 @@
 # Installation
-$ apt-get install sudo
+`$ apt-get install sudo`
 $ echo "deb http://debian.aegirproject.org stable main" | sudo tee -a /etc/apt/sources.list.d/aegir-stable.list
 $ wget -q http://debian.aegirproject.org/key.asc -O- | sudo apt-key add -
 $ sudo apt-get update
