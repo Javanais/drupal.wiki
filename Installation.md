@@ -5,4 +5,5 @@
     sudo apt-get install mysql-server
     sudo mysql_secure_installation
     sudo apt-get install aegir2
-Plus d'info, voir : http://community.aegirproject.org/node/400#Requirements_for_automatic_install_on_Debian
+Plus d'info
+http://community.aegirproject.org/node/400#Requirements_for_automatic_install_on_Debian
