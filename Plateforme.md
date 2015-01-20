@@ -47,7 +47,7 @@ Exemple pour un drupal 7.9, on créé un fichier drupal-7.9.make contenant :
 
 # Cloner un site
 
-    drush @monsite.demo2.javanais.fr provision-clone test-monsite.demo2.javanais.fr
+    drush @monsite.demo.javanais.fr provision-clone test-monsite.demo.javanais.fr
 
 Plus d'info, voir :  
 http://community.aegirproject.org/content/manage-your-aegir-system-command-line
