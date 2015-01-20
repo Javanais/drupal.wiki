@@ -53,5 +53,10 @@ Puis, pour avoir le site dans le backend :
 
     drush @hostmaster hosting-task @platform_drupal622 verify --force
 
+# Migrer site (mettre à jour version) :  
+
+    drush @test-monsite.demo.javanais.fr provision-migrate @platform_drupal734
+    drush @hostmaster hosting-import @test-monsite.demo.javanais.fr
+
 Plus d'info, voir :  
 http://community.aegirproject.org/content/manage-your-aegir-system-command-line
