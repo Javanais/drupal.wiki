@@ -49,5 +49,9 @@ Exemple pour un drupal 7.9, on créé un fichier drupal-7.9.make contenant :
 
     drush @monsite.demo.javanais.fr provision-clone test-monsite.demo.javanais.fr
 
+Puis, pour avoir le site dans le backend :  
+
+    drush @hostmaster hosting-task @platform_drupal622 verify --force
+
 Plus d'info, voir :  
 http://community.aegirproject.org/content/manage-your-aegir-system-command-line
