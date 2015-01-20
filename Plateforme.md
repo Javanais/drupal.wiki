@@ -30,8 +30,5 @@ Exemple pour un drupal 7.9, on créé un fichier drupal-7.9.make contenant :
 ### 4. Importer le site dans le backend Aegir (option)  
 
     drush @hostmaster hosting-import @platform_drupal79
-  
-# Ajout d'un alias drush pour un site
-    drush provision-save '@www.monsite.fr' --context_type='site' --uri='www.monsite.fr' --platform='@platform_drupal622' --server='@server_master' --db_server='@server_localhost' --profile='default' --client_name='admin'
 
 Plus d'info, voir : http://community.aegirproject.org/content/manage-your-aegir-system-command-line
