@@ -45,6 +45,17 @@ Exemple pour un drupal 7.9, on créé un fichier drupal-7.9.make contenant :
 
     drush @hostmaster hosting-task @platform_drupal79 verify
 
+## Supprimer un site
+
+    drush @monsite.demo.javanais.fr provision-delete
+
+Attention, cette commande ne supprime pas le site (node) dans le backend, voir :  
+https://www.drupal.org/node/1341698
+
+    Pour supprimer le site et son entrée dans le backend :  
+
+    drush @hostmaster hosting-task @monsite.demo.javanais.fr delete
+
 # Cloner un site
 
     drush @monsite.demo.javanais.fr provision-clone test-monsite.demo.javanais.fr
