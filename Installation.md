@@ -4,16 +4,9 @@
     wget -q http://debian.aegirproject.org/key.asc -O- | sudo apt-key add -
     sudo apt-get update
     sudo apt-get install mysql-server
-
-Installation guidée de Mysql-server 
-
     sudo mysql_secure_installation
-
-Configuration guidée
     sudo apt-get install aegir2
-Postfix configuration 1 : Mail server configuration : Internet site
-Postfix configuration 2 : System mail name : vps129112.ovh.net
-    Configuring aegir2-hostmaster : Database server password : xxxx
+
 
     Aegir frontend bootstrap correctly, operation was a success!
     Use this URL to login on your new site:
