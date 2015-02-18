@@ -43,7 +43,7 @@ Exemple pour un drupal 7.9, on créé un fichier drupal-7.9.make contenant :
 
 ### 3. Importer dans le backend (option)
 
-    drush @hostmaster hosting-task @platform_drupal79 verify
+    drush @hostmaster hosting-task @platform_drupal79 verify --force
 
 ## Supprimer un site
 
