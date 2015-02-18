@@ -7,10 +7,11 @@
     sudo mysql_secure_installation
     sudo apt-get install aegir2
 
+Et voilà !
 
     Aegir frontend bootstrap correctly, operation was a success!
     Use this URL to login on your new site:
-    http://vps129112.ovh.net/user/reset/1/1424266009/b96968abfe3e0622c6c3cfb4cd811d0e/login
+    http://vps129112.ovh.net/user/reset/1/1424266009/xxx/login
 
 Plus d'info  
 http://community.aegirproject.org/node/400
