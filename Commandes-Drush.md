@@ -45,6 +45,10 @@ Exemple pour un drupal 7.9, on créé un fichier drupal-7.9.make contenant :
 
     drush @hostmaster hosting-task @platform_drupal79 verify --force
 
+### 4. Modifier mot de passe admin
+
+    drush @monsite.demo.javanais.fr upwd admin --password="demo"
+ 
 ## Supprimer un site
 
     drush @monsite.demo.javanais.fr provision-delete
