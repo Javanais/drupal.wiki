@@ -5,7 +5,8 @@
     sudo apt-get update
     sudo apt-get install mysql-server
 
-Installation guidée de Mysql-server
+Installation guidée de Mysql-server 
+
     sudo mysql_secure_installation
 
 Configuration guidée
