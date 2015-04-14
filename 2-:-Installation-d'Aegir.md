@@ -1,7 +1,7 @@
 # Sur un Debian 7  
 
-    sudo apt-get update
     apt-get install sudo
+    sudo apt-get update
     echo "deb http://debian.aegirproject.org stable main" | sudo tee -a /etc/apt/sources.list.d/aegir-stable.list
     wget -q http://debian.aegirproject.org/key.asc -O- | sudo apt-key add -
     sudo apt-get update
