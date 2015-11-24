@@ -7,15 +7,7 @@ Toutes les commandes drush doivent être exécutées en tant que "aegir", pour c
 
 
  
-## Supprimer un site
 
-    drush @monsite.demo.javanais.fr provision-delete
-
-Attention, cette commande ne supprime pas le site (node) dans le backend, voir :  
-https://www.drupal.org/node/1341698  
-Pour supprimer le site et son entrée dans le backend :  
-
-    drush @hostmaster hosting-task @monsite.demo.javanais.fr delete
 
 # Cloner un site
 
