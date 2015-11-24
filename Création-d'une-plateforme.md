@@ -1,5 +1,3 @@
-# Création d'une plateforme (4 étapes)
-
 ### 1. Création du fichier make
 Les plateformes sont crées en utilisant des fichiers .make (voir [drush make](https://www.drupal.org/project/drush_make))  
 Par commodité, nous plaçons les fichiers make dans le même dossier  
