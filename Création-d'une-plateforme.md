@@ -1,0 +1,27 @@
+# Création d'une plateforme (4 étapes)
+
+### 1. Création du fichier make
+Les plateformes sont crées en utilisant des fichiers .make (voir [drush make](https://www.drupal.org/project/drush_make))  
+Par commodité, nous plaçons les fichiers make dans le même dossier  
+
+    mkdir ~/makefiles
+
+Exemple pour un drupal 7.9, on créé un fichier drupal-7.9.make contenant :  
+    
+    api = 2
+    core = 7.x
+    projects[drupal][type] = "core"
+    projects[drupal][download][type] = "get"
+    projects[drupal][download][url] = "http://ftp.drupal.org/files/projects/drupal-7.9.tar.gz"
+
+### 2. Générer l'alias drush pour la plateforme  
+
+    drush --root='/var/aegir/platforms/drupal-7.9' provision-save '@platform_drupal79' --context_type='platform' --makefile='/var/aegir/makefiles/drupal-7.9.make'
+
+### 3. Vérifier (Build) la plateforme
+
+    drush @platform_drupal79 provision-verify
+
+### 4. Importer le site dans le backend Aegir (option)  
+
+    drush @hostmaster hosting-import @platform_drupal79
